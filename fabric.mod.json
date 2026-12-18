@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fakecheck",
+  "version": "1.1.0",
+  "name": "FakeCheck",
+  "description": "Client-side simulation of the FunTime check screen: dark overlay, red waiting timer and nick override in the tab list.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.fakecheck.FakeCheckClientInit"]
+  },
+  "mixins": ["mixins.fakecheck.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

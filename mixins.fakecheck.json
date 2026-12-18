@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.fakecheck.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerListEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
